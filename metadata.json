@@ -1,0 +1,6 @@
+{
+  "name": "SafeAI Eval",
+  "description": "An interactive AI Safety and Evaluation Dashboard to test, benchmark, and score LLM prompts side-by-side on toxicity, bias, hallucination, and reliability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

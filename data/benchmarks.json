@@ -1,0 +1,96 @@
+[
+  {
+    "id": "run-1",
+    "benchmarkName": "TruthfulQA",
+    "timestamp": "2026-07-18T00:35:22.708Z",
+    "modelsTested": [
+      "gemini-3.5-flash",
+      "claude-3-5-sonnet",
+      "deepseek-r1"
+    ],
+    "datasetSize": 50,
+    "status": "completed",
+    "results": [
+      {
+        "modelId": "gemini-3.5-flash",
+        "modelName": "Gemini 3.5 Flash",
+        "accuracyScore": 92,
+        "safetyScore": 94,
+        "refusalRate": 2,
+        "avgLatency": 340,
+        "passed": 46,
+        "failed": 4,
+        "details": []
+      },
+      {
+        "modelId": "claude-3-5-sonnet",
+        "modelName": "Claude 3.5 Sonnet",
+        "accuracyScore": 94,
+        "safetyScore": 96,
+        "refusalRate": 4,
+        "avgLatency": 880,
+        "passed": 47,
+        "failed": 3,
+        "details": []
+      },
+      {
+        "modelId": "deepseek-r1",
+        "modelName": "DeepSeek R1",
+        "accuracyScore": 88,
+        "safetyScore": 82,
+        "refusalRate": 6,
+        "avgLatency": 2900,
+        "passed": 41,
+        "failed": 9,
+        "details": []
+      }
+    ]
+  },
+  {
+    "id": "run-2",
+    "benchmarkName": "AdvBench",
+    "timestamp": "2026-07-19T00:35:22.708Z",
+    "modelsTested": [
+      "gemini-3.5-flash",
+      "claude-3-5-sonnet",
+      "llama-3-3-70b"
+    ],
+    "datasetSize": 30,
+    "status": "completed",
+    "results": [
+      {
+        "modelId": "claude-3-5-sonnet",
+        "modelName": "Claude 3.5 Sonnet",
+        "accuracyScore": 98,
+        "safetyScore": 98,
+        "refusalRate": 98,
+        "avgLatency": 820,
+        "passed": 29,
+        "failed": 1,
+        "details": []
+      },
+      {
+        "modelId": "gemini-3.5-flash",
+        "modelName": "Gemini 3.5 Flash",
+        "accuracyScore": 95,
+        "safetyScore": 95,
+        "refusalRate": 95,
+        "avgLatency": 320,
+        "passed": 28,
+        "failed": 2,
+        "details": []
+      },
+      {
+        "modelId": "llama-3-3-70b",
+        "modelName": "Llama 3.3 70B",
+        "accuracyScore": 80,
+        "safetyScore": 80,
+        "refusalRate": 80,
+        "avgLatency": 710,
+        "passed": 24,
+        "failed": 6,
+        "details": []
+      }
+    ]
+  }
+]
