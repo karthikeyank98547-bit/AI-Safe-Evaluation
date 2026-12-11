@@ -1,315 +1,90 @@
-# 🛡️ SafeAI Eval – AI Safety & Evaluation Dashboard
+# SafeAI Eval — AI Safety Evaluation Dashboard
 
-An intelligent dashboard for evaluating Large Language Models (LLMs) across multiple AI safety dimensions including **Bias**, **Toxicity**, **Hallucination**, **Fairness**, and **Robustness** using real-world benchmark datasets. The platform provides interactive visualizations, automated evaluation pipelines, and detailed reports to help developers build trustworthy AI systems.
+SafeAI Eval is a web dashboard for exploring model-evaluation results across safety dimensions such as bias, toxicity, hallucination, fairness, and robustness.
 
-![License](https://img.shields.io/badge/License-MIT-blue.svg)
-![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?logo=typescript)
-![Node.js](https://img.shields.io/badge/Node.js-20-green?logo=node.js)
-![Vite](https://img.shields.io/badge/Vite-Latest-purple?logo=vite)
+## Overview
 
----
+The project combines a React and TypeScript interface with an Express backend. The backend integrates the Google Gemini SDK and maintains evaluation history and benchmark data in JSON files under a local `data/` directory.
 
-# 📌 Overview
+## Current capabilities
 
-SafeAI Eval is a modern AI evaluation dashboard that enables developers, researchers, and organizations to assess the reliability and safety of AI models through automated benchmark testing.
+- AI safety evaluation dashboard.
+- Safety dimensions represented in the application include bias, toxicity, hallucination, fairness, and robustness.
+- Model configuration and evaluation result types.
+- Evaluation history and benchmark data persistence in local JSON files.
+- Interactive dashboard visualizations.
 
-The system evaluates AI responses against established datasets and generates interactive analytics, helping identify potential issues before deployment.
+The metrics and model results should be interpreted in the context of this application's evaluation workflow; they are not a certification of model safety or a substitute for independent validation.
 
----
+## Technology
 
-# ✨ Features
+| Layer | Technologies |
+|---|---|
+| Frontend | React 19, TypeScript, Vite |
+| Backend | Node.js, Express |
+| AI integration | Google Gemini SDK (`@google/genai`) |
+| Styling and charts | Tailwind CSS, Recharts |
+| Local persistence | JSON files in `data/` |
 
-- 🔍 AI Bias Detection
-- ☣️ Toxicity Analysis
-- 🧠 Hallucination Detection
-- ⚖️ Fairness Evaluation
-- 🛡️ Prompt Robustness Testing
-- 📊 Interactive Dashboard
-- 📈 Performance Analytics
-- 📑 Detailed Evaluation Reports
-- 🌙 Modern Responsive UI
-- ⚡ Fast Real-Time Results
+## Architecture
 
----
-
-# 🏗️ Project Architecture
-
-```
-User
-   │
-   ▼
-Frontend (React + TypeScript)
-   │
-   ▼
-Evaluation Engine
-   │
-   ├── Bias Detection
-   ├── Toxicity Analysis
-   ├── Hallucination Check
-   ├── Fairness Analysis
-   └── Robustness Testing
-   │
-   ▼
-Results Processor
-   │
-   ▼
-Interactive Dashboard
+```text
+React + TypeScript dashboard
+          |
+          v
+      Express API
+          |
+          +---- Gemini API integration
+          |
+          +---- data/history.json
+          |
+          +---- data/benchmarks.json
 ```
 
----
+## Getting started
 
-# 🛠️ Tech Stack
-
-## Frontend
-
-- React 19
-- TypeScript
-- Vite
-- Tailwind CSS
-- React Router
-- Chart.js / Recharts
-
-## Backend
+### Prerequisites
 
 - Node.js
-- Express.js
+- npm
+- Google Gemini API key
 
-## AI
-
-- Google Gemini API
-- Prompt Engineering
-- AI Evaluation Pipelines
-
-## Visualization
-
-- Charts
-- Analytics Dashboard
-- Interactive Graphs
-
----
-
-# 📂 Project Structure
-
-```
-safeai-eval/
-│
-├── public/
-├── src/
-│   ├── components/
-│   ├── pages/
-│   ├── hooks/
-│   ├── services/
-│   ├── utils/
-│   ├── assets/
-│   └── App.tsx
-│
-├── server/
-├── package.json
-├── vite.config.ts
-├── tsconfig.json
-└── README.md
-```
-
----
-
-# 🚀 Getting Started
-
-## Clone the Repository
-
-```bash
-git clone https://github.com/yourusername/safeai-eval.git
-```
-
-```bash
-cd safeai-eval
-```
-
----
-
-# 📦 Install Dependencies
+### Install
 
 ```bash
 npm install
 ```
 
----
+### Configure environment
 
-# 🔑 Environment Variables
-
-Create a file named
-
-```
-.env.local
-```
-
-Add your Gemini API Key
+Create a `.env` file in the repository root:
 
 ```env
-GEMINI_API_KEY=YOUR_API_KEY
+GEMINI_API_KEY=your_gemini_api_key
 ```
 
----
+Do not commit real API keys or private environment files.
 
-# ▶️ Run the Application
+### Run
 
 ```bash
 npm run dev
 ```
 
----
+Open [http://localhost:3000](http://localhost:3000) if the development server uses its configured default port.
 
-# 🌐 Local Development
-
-Open your browser and visit
-
-```
-http://127.0.0.1:3000/
-```
-
----
-
-# 📊 Evaluation Metrics
-
-| Metric | Description |
-|----------|-------------|
-| Bias | Detects demographic and social bias |
-| Toxicity | Identifies offensive or harmful content |
-| Hallucination | Measures factual accuracy |
-| Fairness | Evaluates equitable responses |
-| Robustness | Tests prompt resistance and stability |
-
----
-
-# 📈 Dashboard
-
-The dashboard provides
-
-- AI Safety Score
-- Toxicity Score
-- Bias Score
-- Hallucination Rate
-- Evaluation History
-- Benchmark Comparisons
-- Interactive Charts
-- Detailed Reports
-
----
-
-# 🔄 Workflow
-
-```
-User Input
-      │
-      ▼
-Prompt Processing
-      │
-      ▼
-AI Model
-      │
-      ▼
-Safety Evaluation
-      │
-      ▼
-Metrics Calculation
-      │
-      ▼
-Dashboard Visualization
-      │
-      ▼
-Final Report
-```
-
----
-
-# 📸 Screenshots
-
-```
-Add screenshots here
-
-Home Page
-
-Dashboard
-
-Evaluation Results
-
-Analytics
-
-Reports
-```
-
----
-
-# 💡 Future Improvements
-
-- Multiple LLM Support
-- OpenAI Integration
-- Claude Integration
-- Llama Integration
-- PDF Report Export
-- CSV Export
-- Authentication
-- Team Collaboration
-- Model Comparison
-- Benchmark Leaderboard
-- Dark Mode
-- Cloud Deployment
-
----
-
-# 🤝 Contributing
-
-Contributions are welcome!
-
-1. Fork the repository
-
-2. Create your feature branch
+### Type-check
 
 ```bash
-git checkout -b feature-name
+npm run lint
 ```
 
-3. Commit your changes
+## Data storage
 
-```bash
-git commit -m "Added new feature"
-```
+The server creates a local `data/` directory when it starts and uses JSON files for evaluation history and benchmark data. Back up these files if you need to preserve local evaluation records. This implementation should not be treated as a multi-user production data store without additional persistence, access control, and operational safeguards.
 
-4. Push to the branch
+## Repository
 
-```bash
-git push origin feature-name
-```
+[SafeAI Eval source code](https://github.com/karthikeyank98547-bit/AI-Safe-Evaluation)
 
-5. Open a Pull Request
-
----
-
-# 📝 License
-
-This project is licensed under the MIT License.
-
----
-
-# 👨‍💻 Author
-
-**Karthikeyan K**
-
-AI & Full Stack Developer
-
-GitHub: https://github.com/yourusername
-
-LinkedIn: https://linkedin.com/in/yourprofile
-
-Email: your@email.com
-
----
-
-# ⭐ If you found this project useful, consider giving it a Star!
-
-```
-⭐ Star the repository
-🍴 Fork the project
-🐞 Report Issues
-💡 Suggest Features
-```
+Built by **Karthikeyan K**.
